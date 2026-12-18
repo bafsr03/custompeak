@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BrandName } from "@/components/ui";
 import { isAdmin } from "@/lib/admin";
 import { usingPostgres } from "@/lib/db";
 import { signIn, signOut } from "./actions";
@@ -13,7 +14,7 @@ export default async function AdminLayout({ children }: LayoutProps<"/admin">) {
   if (!(await isAdmin())) {
     return (
       <form action={signIn} className="mx-auto max-w-[360px] px-5 pt-[16svh]">
-        <p className="label">CustomPeak</p>
+        <p className="label"><BrandName /></p>
         <h1 className="mt-2 text-[30px] font-display tracking-tight">Admin</h1>
         <input
           name="key"

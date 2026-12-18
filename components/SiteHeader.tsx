@@ -7,7 +7,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useRecentOrders } from "./orders/recent";
-import { Logo, Monogram } from "./ui";
+import { BrandName, Logo, Monogram } from "./ui";
 
 const LINKS = [
   { href: "/", label: "Inicio" },
@@ -147,7 +147,7 @@ export default function SiteHeader() {
 
         <div className="mt-auto flex items-end justify-between gap-6 pt-10">
           <div className="text-[12.5px] uppercase leading-relaxed tracking-[0.03em] [font-stretch:115%]">
-            <p className="font-medium">CustomPeak</p>
+            <p className="font-medium"><BrandName /></p>
             <p className="text-mute">Polos personalizados · Lima, Perú</p>
             {WHATSAPP && (
               <a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer" className="link-draw text-mute hover:text-ink">

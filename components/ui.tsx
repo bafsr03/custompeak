@@ -31,11 +31,20 @@ export function Monogram({ className = "", outline = false }: { className?: stri
   );
 }
 
+/** The brand name with "Peak" in bold. Inherits size and base weight from its parent. */
+export function BrandName() {
+  return (
+    <>
+      Custom<span className="font-extrabold">Peak</span>
+    </>
+  );
+}
+
 export function Logo({ className = "", compact = false, wordmarkClass = "" }: { className?: string; compact?: boolean; wordmarkClass?: string }) {
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
       <Monogram className="h-[36px]" />
-      {!compact && <span className={`text-[16px] font-medium uppercase tracking-[0.06em] [font-stretch:125%] ${wordmarkClass}`}>CustomPeak</span>}
+      {!compact && <span className={`text-[16px] font-medium uppercase tracking-[0.06em] [font-stretch:125%] ${wordmarkClass}`}><BrandName /></span>}
     </span>
   );
 }
