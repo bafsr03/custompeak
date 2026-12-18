@@ -55,7 +55,7 @@ export default async function AdminOrder({ params }: PageProps<"/admin/pedidos/[
           </p>
           {c.neededBy && <p className="text-[14px]">Lo necesita para: {fmtDate(c.neededBy)}</p>}
           {c.notes && <p className="mt-2 rounded-lg bg-bone/60 p-2.5 text-[13.5px]">{c.notes}</p>}
-          <WhatsAppLink phone={c.phone} text={`Hola ${c.name.split(" ")[0]}, te escribimos de PoloCustom por tu pedido ${o.code}.`} className={`${btn.small} mt-4`}>
+          <WhatsAppLink phone={c.phone} text={`Hola ${c.name.split(" ")[0]}, te escribimos de CustomPeak por tu pedido ${o.code}.`} className={`${btn.small} mt-4`}>
             WhatsApp al cliente
           </WhatsAppLink>
         </section>
@@ -114,7 +114,7 @@ export default async function AdminOrder({ params }: PageProps<"/admin/pedidos/[
                 Taller: <b>{partner.business}</b> <span className="font-mono text-[12px] text-mute">{partner.code}</span>
               </p>
               <div className="mt-2 flex flex-wrap gap-2">
-                <WhatsAppLink phone={partner.phone} text={`Hola ${partner.contact.split(" ")[0]}, te escribimos por el trabajo ${o.code} de PoloCustom.`} className={btn.small}>
+                <WhatsAppLink phone={partner.phone} text={`Hola ${partner.contact.split(" ")[0]}, te escribimos por el trabajo ${o.code} de CustomPeak.`} className={btn.small}>
                   WhatsApp al taller
                 </WhatsAppLink>
                 {["control_calidad", "listo", "enviado", "entregado"].includes(o.status) &&

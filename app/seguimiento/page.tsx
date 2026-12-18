@@ -5,7 +5,7 @@ import { normalizeOrderCode } from "@/lib/tracking";
 
 export const metadata: Metadata = {
   title: "Sigue tu pedido",
-  description: "Consulta el estado de tu pedido de PoloCustom con tu código o tu WhatsApp.",
+  description: "Consulta el estado de tu pedido de CustomPeak con tu código o tu WhatsApp.",
 };
 
 export default async function TrackPage({ searchParams }: PageProps<"/seguimiento">) {

@@ -1,9 +1,9 @@
-# PoloCustom
+# CustomPeak
 
 **Custom t-shirts designed in 3D, made by certified workshops in Lima, Peru.**
-Live at [polocustom.vercel.app](https://polocustom.vercel.app).
+Live at [custompeak.vercel.app](https://custompeak.vercel.app).
 
-Customers upload their own logo or artwork, place it on a 3D shirt in real centimetres, see the price update as they go, and order anything from a single piece to hundreds. Each order is routed to a certified partner workshop, which produces it from a printable job sheet. PoloCustom checks every piece before delivery.
+Customers upload their own logo or artwork, place it on a 3D shirt in real centimetres, see the price update as they go, and order anything from a single piece to hundreds. Each order is routed to a certified partner workshop, which produces it from a printable job sheet. CustomPeak checks every piece before delivery.
 
 ## The store
 

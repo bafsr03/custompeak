@@ -132,7 +132,7 @@ th{font:11px ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacin
 ul.qc{list-style:none;padding:0}ul.qc li:before{content:"☐  "}
 @media print{body{margin:0}a{color:inherit;text-decoration:none}}
 </style></head><body>
-<div class="eyebrow">PoloCustom · Ficha técnica · ${esc(forWho)}</div>
+<div class="eyebrow">CustomPeak · Ficha técnica · ${esc(forWho)}</div>
 <h1>${esc(o.code)}</h1>
 <div class="eyebrow">Generada el ${esc(fmt(new Date()))}</div>
 <div class="views">${views.map((v) => `<figure><img src="${esc(encodeURI(v.path))}" alt="Vista ${esc(v.s)}"><figcaption>${esc(v.path)}</figcaption></figure>`).join("")}</div>

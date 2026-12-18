@@ -182,9 +182,9 @@ export default function Studio({ mpEnabled, whatsapp }: { mpEnabled: boolean; wh
   async function exportPhoto() {
     if (!viewer.current) return;
     setBusy("Renderizando foto…");
-    const blob = await viewer.current.snapshot(view === "back" ? "back" : view === "front" ? "front" : "three", { watermark: "polocustom.pe" });
+    const blob = await viewer.current.snapshot(view === "back" ? "back" : view === "front" ? "front" : "three", { watermark: "custompeak.pe" });
     setBusy(null);
-    if (blob) download(blob, `polocustom-${view}.png`);
+    if (blob) download(blob, `custompeak-${view}.png`);
   }
 
   async function exportVideo() {
@@ -192,7 +192,7 @@ export default function Studio({ mpEnabled, whatsapp }: { mpEnabled: boolean; wh
     setBusy("Grabando video 360°…");
     const out = await viewer.current.record(6);
     setBusy(null);
-    if (out) download(out.blob, `polocustom-360.${out.ext}`);
+    if (out) download(out.blob, `custompeak-360.${out.ext}`);
     else setError("Tu navegador no permite grabar video. Prueba en Chrome.");
   }
 

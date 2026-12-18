@@ -17,7 +17,7 @@ export default async function Job({ params }: PageProps<"/portal/trabajo/[code]"
   const partner = await currentPartner();
   if (!partner) redirect("/portal");
   const o = await getOrder(code);
-  // Customer details stay with PoloCustom: partners see the job, not the client.
+  // Customer details stay with CustomPeak: partners see the job, not the client.
   if (!o || o.partnerId !== partner.id) redirect("/portal");
   const s = ORDER_STATUS[o.status];
   const back = `/portal/trabajo/${o.code}`;

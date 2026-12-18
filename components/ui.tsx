@@ -35,7 +35,7 @@ export function Logo({ className = "", compact = false, wordmarkClass = "" }: { 
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
       <Monogram className="h-[36px]" />
-      {!compact && <span className={`text-[16px] font-medium uppercase tracking-[0.06em] [font-stretch:125%] ${wordmarkClass}`}>PoloCustom</span>}
+      {!compact && <span className={`text-[16px] font-medium uppercase tracking-[0.06em] [font-stretch:125%] ${wordmarkClass}`}>CustomPeak</span>}
     </span>
   );
 }

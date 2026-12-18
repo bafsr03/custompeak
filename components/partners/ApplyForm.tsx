@@ -100,7 +100,7 @@ export default function ApplyForm() {
       <div>
         <label className="flex items-start gap-3 text-[14px]">
           <input type="checkbox" name="terms" className="mt-1 size-4 accent-[var(--accent)]" />
-          <span>Autorizo a PoloCustom a contactarme por WhatsApp y a visitar mi taller como parte de la certificación.</span>
+          <span>Autorizo a CustomPeak a contactarme por WhatsApp y a visitar mi taller como parte de la certificación.</span>
         </label>
         <Err msg={e.terms} />
       </div>

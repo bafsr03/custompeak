@@ -6,7 +6,7 @@ import { redirect } from "next/navigation";
 export const ADMIN_COOKIE = "pc_admin";
 
 // The cookie holds a hash of the key, so the key itself never sits in the browser.
-export const adminToken = (key: string) => createHash("sha256").update(`polocustom-admin:${key}`).digest("hex");
+export const adminToken = (key: string) => createHash("sha256").update(`custompeak-admin:${key}`).digest("hex");
 
 export function keyMatches(given: string) {
   const key = process.env.ADMIN_KEY;

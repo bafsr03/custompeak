@@ -224,7 +224,7 @@ async function notifyNewOrder(o: Order) {
   if (o.customer.email) {
     const track = site ? `${site}/pedido/${o.code}` : "";
     const text = [`Hola ${o.customer.name.split(" ")[0]}, recibimos tu pedido ${o.code}.`, summary(o), `Total ${soles(o.quote.total)}`, track && `Síguelo aquí: ${track}`].filter(Boolean).join("\n");
-    await sendMail({ to: o.customer.email, subject: `Tu pedido ${o.code} en PoloCustom`, text, html: text.split("\n").map((l) => `<p>${escapeHtml(l)}</p>`).join("") });
+    await sendMail({ to: o.customer.email, subject: `Tu pedido ${o.code} en CustomPeak`, text, html: text.split("\n").map((l) => `<p>${escapeHtml(l)}</p>`).join("") });
   }
 }
 
@@ -239,7 +239,7 @@ export async function checkoutUrl(o: Order, site: string) {
   const [first, ...rest] = o.customer.name.split(/\s+/);
   const pref = await createPreference({
     items: [
-      { id: o.code, title: `PoloCustom ${o.code}: ${summary(o)}`.slice(0, 250), quantity: 1, currency_id: "PEN", unit_price: q.subtotal },
+      { id: o.code, title: `CustomPeak ${o.code}: ${summary(o)}`.slice(0, 250), quantity: 1, currency_id: "PEN", unit_price: q.subtotal },
       ...(q.shipping ? [{ id: "envio", title: SHIPPING[o.ship].name, quantity: 1, currency_id: "PEN", unit_price: q.shipping }] : []),
     ],
     // Test sellers refuse checkouts that carry a real buyer's email, so test mode sends no buyer details.
@@ -247,7 +247,7 @@ export async function checkoutUrl(o: Order, site: string) {
       payer: { name: first, surname: rest.join(" "), email: o.customer.email, phone: { number: o.customer.phone.replace(/\D/g, "") } },
     }),
     external_reference: o.code,
-    statement_descriptor: "POLOCUSTOM",
+    statement_descriptor: "CUSTOMPEAK",
     ...(isPublic && {
       back_urls: { success: `${site}/pedido/${o.code}`, pending: `${site}/pedido/${o.code}`, failure: `${site}/pedido/${o.code}` },
       auto_return: "approved" as const,

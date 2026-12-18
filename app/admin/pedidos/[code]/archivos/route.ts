@@ -9,5 +9,5 @@ export async function GET(req: Request, ctx: RouteContext<"/admin/pedidos/[code]
   const o = await getOrder(code);
   if (!o) return new Response("No encontrado", { status: 404 });
   const layer = new URL(req.url).searchParams.get("capa");
-  return layer ? layerFileResponse(o, layer) : jobZipResponse(o, "PoloCustom");
+  return layer ? layerFileResponse(o, layer) : jobZipResponse(o, "CustomPeak");
 }

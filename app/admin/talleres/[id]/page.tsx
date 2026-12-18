@@ -56,7 +56,7 @@ export default async function AdminPartner({ params }: PageProps<"/admin/tallere
           </dl>
           {p.machines && <Block k="Máquinas y equipos" v={p.machines} />}
           {p.about && <Block k="Sobre el taller" v={p.about} />}
-          <WhatsAppLink phone={p.phone} text={`Hola ${p.contact.split(" ")[0]}, te escribimos de PoloCustom por tu postulación ${p.code}.`} className={`${btn.small} mt-5`}>
+          <WhatsAppLink phone={p.phone} text={`Hola ${p.contact.split(" ")[0]}, te escribimos de CustomPeak por tu postulación ${p.code}.`} className={`${btn.small} mt-5`}>
             WhatsApp
           </WhatsAppLink>
         </section>

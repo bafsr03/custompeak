@@ -2,7 +2,7 @@
 // a failed email must not undo a paid order.
 //
 // Gmail (works today, no domain needed): GMAIL_USER + GMAIL_APP_PASSWORD.
-// Resend (once you own a domain):        RESEND_API_KEY + MAIL_FROM, e.g. "PoloCustom <pedidos@polocustom.pe>".
+// Resend (once you own a domain):        RESEND_API_KEY + MAIL_FROM, e.g. "CustomPeak <pedidos@custompeak.pe>".
 // OWNER_EMAIL receives new-order alerts (defaults to GMAIL_USER).
 import nodemailer, { type Transporter } from "nodemailer";
 
@@ -27,7 +27,7 @@ export async function sendMail(m: Mail): Promise<boolean> {
     }
     if (process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD) {
       gmail ??= nodemailer.createTransport({ service: "gmail", auth: { user: process.env.GMAIL_USER, pass: process.env.GMAIL_APP_PASSWORD } });
-      await gmail.sendMail({ from: `PoloCustom <${process.env.GMAIL_USER}>`, to: m.to, subject: m.subject, html: m.html, text: m.text, replyTo: m.replyTo });
+      await gmail.sendMail({ from: `CustomPeak <${process.env.GMAIL_USER}>`, to: m.to, subject: m.subject, html: m.html, text: m.text, replyTo: m.replyTo });
       return true;
     }
     console.info(`[mail] not configured, skipped "${m.subject}"`);

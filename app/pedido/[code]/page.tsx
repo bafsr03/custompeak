@@ -101,7 +101,7 @@ export default async function OrderPage({ params, searchParams }: PageProps<"/pe
               <button className={`${btn.primary} w-full`}>Pagar {soles(order.quote.total)} con Mercado Pago</button>
             </form>
           )}
-          <KeepOrder code={order.code} url={`${(process.env.SITE_URL ?? "https://polocustom.vercel.app").replace(/\/$/, "")}/pedido/${order.code}`} />
+          <KeepOrder code={order.code} url={`${(process.env.SITE_URL ?? "https://custompeak.vercel.app").replace(/\/$/, "")}/pedido/${order.code}`} />
           {wa && (
             <WhatsAppLink phone={wa} text={`Hola, consulto por mi pedido ${order.code}`} className={`${btn.ghost} w-full`}>
               Escribir por WhatsApp

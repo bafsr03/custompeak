@@ -11,10 +11,10 @@ const mono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL || "http://localhost:3000"),
-  title: { default: "PoloCustom · Polos personalizados en 3D", template: "%s · PoloCustom" },
+  title: { default: "CustomPeak · Polos personalizados en 3D", template: "%s · CustomPeak" },
   description:
     "Diseña tu polo en 3D con tu propio logo o arte, desde 1 unidad hasta cientos. Lo producen talleres certificados y lo revisamos prenda por prenda antes de entregarlo.",
-  openGraph: { siteName: "PoloCustom", locale: "es_PE", type: "website" },
+  openGraph: { siteName: "CustomPeak", locale: "es_PE", type: "website" },
 };
 
 export const viewport: Viewport = { themeColor: "#f5f2e5" };

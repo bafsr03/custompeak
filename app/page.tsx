@@ -143,7 +143,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-24 md:grid-cols-[1.2fr_1fr] md:px-12 md:py-32">
           <div className="md:sticky md:top-28 md:self-start">
             <p className="label !text-ink" data-reveal>
-              Por qué PoloCustom
+              Por qué CustomPeak
             </p>
             <Words
               as="h2"
@@ -212,7 +212,7 @@ export default function Home() {
             </nav>
           </div>
           <p className="title-caps mt-14 translate-y-[12%] whitespace-nowrap text-center text-[clamp(34px,10.2vw,158px)] leading-none" aria-hidden>
-            PoloCustom
+            CustomPeak
           </p>
         </div>
       </footer>
