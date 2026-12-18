@@ -32,7 +32,7 @@ export default function KeepOrder({ code, url }: { code: string; url: string }) 
           {copied ? "¡Copiado!" : "Copiar enlace"}
         </button>
         <a
-          href={`https://wa.me/?text=${encodeURIComponent(`Mi pedido PoloCustom ${code}: ${url}`)}`}
+          href={`https://wa.me/?text=${encodeURIComponent(`Mi pedido CustomPeak ${code}: ${url}`)}`}
           target="_blank"
           rel="noreferrer"
           className="btn btn-ghost btn-sm h-10 bg-paper"

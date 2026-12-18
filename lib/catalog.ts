@@ -3,7 +3,7 @@
 // Shared by the studio (client) and the order API (server), so a quote is computed the same way on both.
 
 export const CURRENCY = "PEN";
-export const BRAND = "PoloCustom";
+export const BRAND = "CustomPeak";
 
 export type FitId = "regular" | "oversize" | "boxy";
 export type SizeId = "S" | "M" | "L";
@@ -30,7 +30,7 @@ export type Fit = {
   model?: string;
 };
 
-// Regular M (72 x 53) and Oversize M (76 x 63) are the measures from the first PoloCustom MVP.
+// Regular M (72 x 53) and Oversize M (76 x 63) are the measures from the first CustomPeak MVP.
 // Boxy is our own B-001 pattern: M measured from the CLO pattern pieces (61 flat chest, 65 front length,
 // 21 sleeve); S and L are graded ±3 / ±2 / ±1 until the real graded pieces are exported.
 export const FITS: Record<FitId, Fit> = {

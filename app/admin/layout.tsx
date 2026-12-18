@@ -13,7 +13,7 @@ export default async function AdminLayout({ children }: LayoutProps<"/admin">) {
   if (!(await isAdmin())) {
     return (
       <form action={signIn} className="mx-auto max-w-[360px] px-5 pt-[16svh]">
-        <p className="label">PoloCustom</p>
+        <p className="label">CustomPeak</p>
         <h1 className="mt-2 text-[30px] font-display tracking-tight">Admin</h1>
         <input
           name="key"

@@ -74,7 +74,7 @@ export default function SiteHeader() {
             <span className="hidden sm:inline">Menú</span>
           </button>
 
-          <Link href="/" aria-label="PoloCustom, inicio" className="justify-self-center">
+          <Link href="/" aria-label="CustomPeak, inicio" className="justify-self-center">
             <Logo wordmarkClass="hidden sm:inline" />
           </Link>
 
@@ -147,7 +147,7 @@ export default function SiteHeader() {
 
         <div className="mt-auto flex items-end justify-between gap-6 pt-10">
           <div className="text-[12.5px] uppercase leading-relaxed tracking-[0.03em] [font-stretch:115%]">
-            <p className="font-medium">PoloCustom</p>
+            <p className="font-medium">CustomPeak</p>
             <p className="text-mute">Polos personalizados · Lima, Perú</p>
             {WHATSAPP && (
               <a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer" className="link-draw text-mute hover:text-ink">

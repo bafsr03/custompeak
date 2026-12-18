@@ -5,7 +5,7 @@ function secret() {
   const s = process.env.SESSION_SECRET || process.env.ADMIN_KEY;
   if (s) return s;
   if (process.env.NODE_ENV === "production") throw new Error("Set SESSION_SECRET.");
-  return "polocustom-dev-only-secret";
+  return "custompeak-dev-only-secret";
 }
 
 const mac = (v: string) => createHmac("sha256", secret()).update(v).digest("base64url");

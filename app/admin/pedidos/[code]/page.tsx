@@ -55,7 +55,7 @@ export default async function AdminOrder({ params }: PageProps<"/admin/pedidos/[
           </p>
           {c.neededBy && <p className="text-[14px]">Lo necesita para: {fmtDate(c.neededBy)}</p>}
           {c.notes && <p className="mt-2 rounded-lg bg-bone/60 p-2.5 text-[13.5px]">{c.notes}</p>}
-          <WhatsAppLink phone={c.phone} text={`Hola ${c.name.split(" ")[0]}, te escribimos de PoloCustom por tu pedido ${o.code}.`} className={`${btn.small} mt-4`}>
+          <WhatsAppLink phone={c.phone} text={`Hola ${c.name.split(" ")[0]}, te escribimos de CustomPeak por tu pedido ${o.code}.`} className={`${btn.small} mt-4`}>
             WhatsApp al cliente
           </WhatsAppLink>
         </section>
@@ -114,7 +114,7 @@ export default async function AdminOrder({ params }: PageProps<"/admin/pedidos/[
                 Taller: <b>{partner.business}</b> <span className="font-mono text-[12px] text-mute">{partner.code}</span>
               </p>
               <div className="mt-2 flex flex-wrap gap-2">
-                <WhatsAppLink phone={partner.phone} text={`Hola ${partner.contact.split(" ")[0]}, te escribimos por el trabajo ${o.code} de PoloCustom.`} className={btn.small}>
+                <WhatsAppLink phone={partner.phone} text={`Hola ${partner.contact.split(" ")[0]}, te escribimos por el trabajo ${o.code} de CustomPeak.`} className={btn.small}>
                   WhatsApp al taller
                 </WhatsAppLink>
                 {["control_calidad", "listo", "enviado", "entregado"].includes(o.status) &&
@@ -169,8 +169,13 @@ export default async function AdminOrder({ params }: PageProps<"/admin/pedidos/[
       )}
 
       <section>
-        <h2 className="mb-3 text-[20px] font-display tracking-tight">Ficha técnica</h2>
-        <TechSheet o={o} />
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+          <h2 className="text-[20px] font-display tracking-tight">Ficha técnica</h2>
+          <a href={`/admin/pedidos/${o.code}/archivos`} download className="no-print inline-flex h-9 items-center rounded-md border border-line px-3.5 text-[13px] font-semibold hover:border-ink/40">
+            Descargar ficha y archivos (.zip)
+          </a>
+        </div>
+        <TechSheet o={o} files={`/admin/pedidos/${o.code}/archivos`} />
       </section>
 
       <div className="grid gap-4 lg:grid-cols-2">

@@ -9,7 +9,7 @@ export default function Certify({ id, code, phone, contact, rekey }: { id: strin
   const [state, action, pending] = useActionState(certifyAction, {});
   if (state.key) {
     const site = typeof window !== "undefined" ? window.location.origin : "";
-    const text = `Hola ${contact.split(" ")[0]}, ¡bienvenido a PoloCustom! Ya estás certificado.\nPortal: ${site}/portal\nCódigo: ${code}\nClave: ${state.key}\nGuárdala; no la compartas.`;
+    const text = `Hola ${contact.split(" ")[0]}, ¡bienvenido a CustomPeak! Ya estás certificado.\nPortal: ${site}/portal\nCódigo: ${code}\nClave: ${state.key}\nGuárdala; no la compartas.`;
     return (
       <div className="rounded-2xl bg-good/10 p-4">
         <p className="label !text-good">Clave de acceso (se muestra una sola vez)</p>

@@ -8,7 +8,7 @@ import { PARTNER_KIND, type PartnerKind } from "@/lib/types";
 
 export const metadata: Metadata = {
   title: "Partners: talleres y operarios",
-  description: "Certifica tu taller de Gamarra con PoloCustom y recibe pedidos de polos personalizados con diseño listo, ficha técnica y pago por trabajo.",
+  description: "Certifica tu taller de Gamarra con CustomPeak y recibe pedidos de polos personalizados con diseño listo, ficha técnica y pago por trabajo.",
 };
 
 // A typical job: regular tee, 20/1 jersey, medium DTF print. What the workshop is paid per piece.
